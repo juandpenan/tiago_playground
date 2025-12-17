@@ -1,0 +1,40 @@
+agents:
+  - name: "person_bedroom"
+    waypoints:
+      - [-3.0, 4.0, 1.0]   
+      - [-3.0, 2.0, 1.0]   
+      - [-1.0, 0.0, 1.0]   
+      - [2.0, -1.0, 1.0]   
+      - [4.0, -1.0, 1.0]   
+      - [4.0, 1.0, 1.0]    
+      - [2.0, 2.0, 1.0]    
+      - [-1.0, 2.0, 1.0]   
+    
+  
+  - name: "person_living_room"
+    waypoints:
+      - [3.0, -2.0, 1.0]   
+      - [5.0, -2.0, 1.0]   
+      - [5.0, 2.0, 1.0]    
+      - [3.0, 2.0, 1.0]    
+  
+  - name: "person_kitchen"
+    waypoints:
+      - [3.0, 3.5, 1.0]    
+      - [1.0, 4.0, 1.0]    
+      - [-1.0, 4.5, 1.0]   
+      - [-1.0, 3.0, 1.0]   
+      - [1.0, 3.0, 1.0]    
+  
+  - name: "person_upper_room"
+    waypoints:
+      - [-4.0, -3.0, 1.0]  
+      - [-2.0, -3.0, 1.0]  
+      - [-2.0, -1.0, 1.0]  
+      - [-4.0, -1.0, 1.0]  
+
+# Walking speed typical for indoor navigation (m/s)
+velocity: 0.8
+
+# Turning speed for indoor movement (rad/s)
+angular_velocity: 1.2

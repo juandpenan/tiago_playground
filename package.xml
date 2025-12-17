@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>tiago_playground</name>
+  <version>1.0.0</version>
+  <description>
+    Tiago Playground package for simulating TIAGo robot with dynamic human agents.
+    Generates Gazebo worlds with configurable agents that walk between waypoints.
+  </description>
+  <maintainer email="juan97pena@gmail.com">Juan Peña</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Execution dependencies -->
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>launch_pal</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  
+  <!-- TIAGo dependencies -->
+  <exec_depend>tiago_description</exec_depend>
+  <exec_depend>tiago_gazebo</exec_depend>
+  <exec_depend>tiago_bringup</exec_depend>
+  <exec_depend>tiago_2dnav</exec_depend>
+  <exec_depend>tiago_moveit_config</exec_depend>
+  
+  <!-- World and gazebo dependencies -->
+  <exec_depend>br2_gazebo_worlds</exec_depend>
+  
+  <!-- Optional dependencies for advanced navigation -->
+  <exec_depend>pmb2_description</exec_depend>
+  <exec_depend>pal_hey5_description</exec_depend>
+  <exec_depend>pal_gripper_description</exec_depend>
+  <exec_depend>pal_robotiq_description</exec_depend>
+  <exec_depend>omni_base_description</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
